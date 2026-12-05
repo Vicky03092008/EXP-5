@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Vigneshwaran P S | **Reg. No.:** | 26018105|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 30-11-26 | **Batch / Section:** | 26ODJ166 |
 
 ---
 
@@ -61,13 +61,13 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-*[ Insert the line regulation circuit diagram here ]*
+![1](1.jpeg)
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+![2](2.jpeg)
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -77,7 +77,7 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+
 
 **Figure 3:** Proteus simulation – line regulation
 
@@ -89,31 +89,29 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### A. Line regulation (RL = 100 Ω, constant)
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 | 2 | 0.18 |
+| 2 | 4 | 0.36 |
+| 3 | 8 | 0.73 |
+| 4 | 12 | 1.09 |
+| 5 | 18 | 1.64 |
+| 6 | 20 | 1.64 |
+|
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### B. Load regulation (Vin = 10 V, Constant)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 | 100 | 5.19 |
+| 2 | 200 | 5.20 |
+| 3 | 300 | 5.50 |
+| 4 | 400 | 5.86 |
+| 5 | 500 | 5.86 |
+| 6 | 600 | 5.86 |
+
 
 ## FORMULAE
 
@@ -127,13 +125,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+![3](3.png)
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+![4](4.png)
 
 **Figure 6:** Load regulation characteristics
 
